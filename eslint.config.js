@@ -1,9 +1,9 @@
-import eslintPluginAstro, { processors, rules } from 'eslint-plugin-astro'
+import eslintPluginAstro, { processors, rules } from "eslint-plugin-astro";
 export default [
-    ...eslintPluginAstro.configs.recommended,
-    {
-        files: ["*.astro", "*.ts", "*.tsx"],
-        processors: "astro/client-side-ts",
-        rules: {}
-    }
+  ...eslintPluginAstro.configs.recommended,
+  {
+    files: ["*.astro", "*.ts", "*.tsx"],
+    processors: "astro/client-side-ts",
+    rules: {},
+  },
 ];
