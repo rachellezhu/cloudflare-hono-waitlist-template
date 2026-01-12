@@ -1,8 +1,9 @@
 ---
 import Layout from "../layouts/Layout.astro";
 import Hero from "../components/Hero.astro";
-import { Signup } from "../components/Signup";
 import Card from "../components/Card.astro";
+import { Signup } from "../components/Signup";
+import { ServerStatus } from "../components/ServerStatus";
 
 // Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
 // Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
@@ -27,4 +28,5 @@ import Card from "../components/Card.astro";
       description="Find your new weaboo friends, chatting and group voice/video calling"
     />
   </div>
+  <ServerStatus client:load />
 </Layout>
