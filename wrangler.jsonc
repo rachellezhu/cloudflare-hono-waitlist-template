@@ -2,4 +2,23 @@
   "name": "cloudflare-hono-waitlist-template",
   "main": "src/server/index.ts",
   "compatibility_date": "2025-09-27",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS"
+  },
+  "env": {
+    "staging": {
+      "vars": {
+        "ENVIRONMENT": "staging",
+        "CF_ACCESS_DOMAIN": "https://royansaifurrobbi.cloudflareaccess.com/cdn-cgi/access/certs",
+        "TEAM_DOMAIN": "https://royansaifurrobbi.cloudflareaccess.com",
+        "POLICY_AUD": "6d044e685809e1f81568dfd5290ca82ee2fc292e6530d792cddf49c25e0125a4"
+      }
+    },
+    "production": {
+      "vars": {
+        "ENVIRONMENT": "production"
+      }
+    }
+  }
 }
