@@ -10,7 +10,8 @@
     {
       "binding": "DB",
       "database_name": "weebline_local_db",
-      "database_id": "db12345"
+      "database_id": "db12345",
+      "migrations_dir": "./src/server/db/migrations"
     }
   ],
   "env": {
@@ -25,7 +26,8 @@
         {
           "binding": "DB",
           "database_name": "weebline_staging_db",
-          "database_id": "b1f0d78f-b205-4d94-a59c-4b8f0bc07da4"
+          "database_id": "b1f0d78f-b205-4d94-a59c-4b8f0bc07da4",
+          "migrations_dir": "./src/server/db/migrations/"
         }
       ]
     },

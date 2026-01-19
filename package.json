@@ -15,7 +15,10 @@
     "dryrun:staging": "bun run build:client && wrangler deploy --dry-run --env staging",
     "dryrun:prod": "bun run build:client && wrangler deploy --dry-run --env production",
     "deploy:staging": "bun run build:client && wrangler deploy --env staging",
-    "deploy:prod": "bun run build:client && wrangler deploy --env production"
+    "deploy:prod": "bun run build:client && wrangler deploy --env production",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate:local": "wrangler d1 migrations apply weebline_local_db --local",
+    "db:migrate:staging": "wrangler d1 migrations apply weebline_staging_db --remote --env staging"
   },
   "dependencies": {
     "@astrojs/react": "^4.4.2",
@@ -25,6 +28,7 @@
     "@typescript-eslint/parser": "^8.52.0",
     "astro": "^5.16.8",
     "concurrently": "^9.2.1",
+    "drizzle-orm": "^0.45.1",
     "eslint": "^9.39.2",
     "eslint-plugin-astro": "^1.5.0",
     "hono": "^4.11.3",
@@ -38,7 +42,9 @@
     "wrangler": "^4.59.2"
   },
   "devDependencies": {
+    "@cloudflare/workers-types": "^4.20260118.0",
     "daisyui": "^5.5.14",
+    "drizzle-kit": "^0.31.8",
     "prettier-plugin-tailwindcss": "^0.7.2"
   }
 }
