@@ -6,6 +6,13 @@
     "directory": "./dist",
     "binding": "ASSETS"
   },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "weebline_local_db",
+      "database_id": "db12345"
+    }
+  ],
   "env": {
     "staging": {
       "vars": {
@@ -13,7 +20,14 @@
         "CF_ACCESS_DOMAIN": "https://royansaifurrobbi.cloudflareaccess.com/cdn-cgi/access/certs",
         "TEAM_DOMAIN": "https://royansaifurrobbi.cloudflareaccess.com",
         "POLICY_AUD": "6d044e685809e1f81568dfd5290ca82ee2fc292e6530d792cddf49c25e0125a4"
-      }
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "weebline_staging_db",
+          "database_id": "b1f0d78f-b205-4d94-a59c-4b8f0bc07da4"
+        }
+      ]
     },
     "production": {
       "vars": {
