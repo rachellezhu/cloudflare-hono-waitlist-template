@@ -32,7 +32,7 @@ it("throws an error when inserting a duplicate email", async () => {
   expect(insertSubscriber({} as D1Database, newSub)).rejects.toThrow();
 });
 
-it("throws an error when trying to insert an invalid wmail", async () => {
+it("throws an error when trying to insert an invalid email", async () => {
   const newSub: NewSubscriber = { email: "test@test" };
   expect(insertSubscriber({} as D1Database, newSub)).rejects.toThrow();
 });
