@@ -1,12 +1,12 @@
 import { it, expect, mock, beforeEach } from "bun:test";
-import { insertSubscriber } from "./queries";
+import { insertSubscriber } from "../queries";
 import type { D1Database } from "@cloudflare/workers-types";
-import type { NewSubscriber } from "./schema";
-import { getTestDb } from "../../../test/get-test-db";
+import type { NewSubscriber } from "../schema";
+import { getTestDb } from "../../../../test/get-test-db";
 import { reset } from "drizzle-seed";
-import * as schema from "./schema";
+import * as schema from "../schema";
 
-mock.module("./db.ts", () => {
+mock.module("../db.ts", () => {
   return {
     getDb: () => getTestDb(),
   };

@@ -17,10 +17,12 @@ export const accessAuth = createMiddleware(async (c, next) => {
   }
 
   try {
-    const JWKS = createRemoteJWKSet(new URL(c.env.CF_ACCESS_DOMAIN));
+    const JWKS = createRemoteJWKSet(
+      new URL(`${c.env.CF_ACCESS_DOMAIN}/cdn-cgi/access/certs`),
+    );
 
     await jwtVerify(token, JWKS, {
-      issuer: c.env.TEAM_DOMAIN,
+      issuer: c.env.CF_ACCESS_DOMAIN,
       audience: c.env.POLICY_AUD,
     });
 
