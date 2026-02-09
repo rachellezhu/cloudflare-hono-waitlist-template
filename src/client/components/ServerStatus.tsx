@@ -8,26 +8,10 @@ export const ServerStatus = () => {
       .then((data) => setStatus(data));
   }, []);
 
-  const ua = navigator.userAgent;
-  let agent = "desktop";
-  if (
-    /Mobile|Android|iP(hone|od|ad)|IEMobile|BlackBerry|Kindle|Silk-Accelerated|(hpw|web)OS|Opera M(obi|ini)|tablet|playbook|silk|(android(?!.*mobi))/i.test(
-      ua,
-    )
-  ) {
-    agent = "mobile";
-  }
-
-  console.log(ua);
-  console.log(agent);
-
   return (
     <div className="pt-18 pb-12">
       <h1 className="text-center text-lg">Server Status</h1>
       <p className="text-center text-green-500">{status}</p>
-      <p className="text-center text-green-500">
-        You are accessing this on {agent}
-      </p>
     </div>
   );
 };
