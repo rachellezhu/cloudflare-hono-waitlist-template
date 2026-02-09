@@ -10,11 +10,8 @@ export const ServerStatus = () => {
 
   const ua = navigator.userAgent;
   let agent = "desktop";
-  if (/tablet|ipad|playbook|silk|(android(?!.*mobi))/i.test(ua)) {
-    agent = "tablet";
-  }
   if (
-    /Mobile|Android|iP(hone|od)|IEMobile|BlackBerry|Kindle|Silk-Accelerated|(hpw|web)OS|Opera M(obi|ini)/i.test(
+    /Mobile|Android|iP(hone|od|ad)|IEMobile|BlackBerry|Kindle|Silk-Accelerated|(hpw|web)OS|Opera M(obi|ini)|tablet|playbook|silk|(android(?!.*mobi))/i.test(
       ua,
     )
   ) {

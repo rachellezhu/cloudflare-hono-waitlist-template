@@ -3,10 +3,19 @@ import { useState, type FormEvent } from "react";
 
 export const Signup = () => {
   const [email, setEmail] = useState<string>("");
+  const ua = navigator.userAgent;
+  let agent = "desktop";
+  if (
+    /Mobile|Android|iP(hone|od)|IEMobile|BlackBerry|Kindle|Silk-Accelerated|(hpw|web)OS|Opera M(obi|ini)|tablet|ipad|playbook|silk|(android(?!.*mobi))/i.test(
+      ua,
+    )
+  ) {
+    agent = "mobile";
+  }
 
   const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    const body = { email, device: "mobile" };
+    const body = { email, device: agent };
     const res = await fetch("/api/subscriber", {
       method: "POST",
       body: JSON.stringify(body),
