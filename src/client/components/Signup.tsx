@@ -24,8 +24,8 @@ export const Signup = () => {
   };
 
   return (
-    <div className="join">
-      <form className="flex" onSubmit={(e) => handleSubmit(e)}>
+    <div>
+      <form className="join" onSubmit={(e) => handleSubmit(e)}>
         <div>
           <label className="input validator join-item">
             <Mail className="text-neutral-content" />
