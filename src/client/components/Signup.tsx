@@ -14,6 +14,8 @@ export const Signup = () => {
     });
     const data = await res.json();
 
+    setEmail("");
+
     if (data.data) {
       return alert(`${email} successfully registered`);
     }
