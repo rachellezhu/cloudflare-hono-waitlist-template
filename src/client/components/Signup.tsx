@@ -41,6 +41,7 @@ export const Signup = () => {
             <input
               type="email"
               placeholder="mail@site.com"
+              name="email"
               required
               value={email}
               onChange={(e) => setEmail(e.target.value)}
