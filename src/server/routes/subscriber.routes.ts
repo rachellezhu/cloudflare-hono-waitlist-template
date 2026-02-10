@@ -1,6 +1,6 @@
 import { Hono } from "hono";
 import { insertSubscriberValidator } from "../../validators/email/insert-subcriber.validator";
-import { SubscriberController } from "../controllers/subscriber.controllers";
+import { SubscriberServices } from "../services/subscriber.services";
 import { accessAuth } from "../middleware/auth";
 import type { Bindings } from "../types/binding.type";
 
@@ -14,7 +14,7 @@ subscriberRoutes.post("/", insertSubscriberValidator, async (c) => {
   const data = c.req.valid("json");
 
   try {
-    const newSubscriber = await SubscriberController.insertNewSubscriber(
+    const newSubscriber = await SubscriberServices.insertNewSubscriber(
       data,
       c.env,
     );

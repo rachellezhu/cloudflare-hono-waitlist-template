@@ -2,7 +2,7 @@ import { checkEmailAlreadySubscribed, insertSubscriber } from "../db/queries";
 import type { NewSubscriber } from "../db/schema";
 import type { Bindings } from "../types/binding.type";
 
-export class SubscriberController {
+export class SubscriberServices {
   public static async insertNewSubscriber(
     { email, device }: Pick<NewSubscriber, "email" | "device">,
     env: Bindings,
